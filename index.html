@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Medieval Art Historical Timeline Classifier</title>
+    <link href="styles.css" rel="stylesheet" type="text/css" />
+  </head>
+
+  <body>
+    <div class="bubble">
+      <h1>Medieval architecture Period Timeline Classifier</h1>
+      <p>
+        This website was designed to help students easily identify the types and
+        periods of medieval architecture history. This AI recognizes the
+        different patterns of different artistic periods in an attempt to place
+        the work in time.
+      </p>
+
+      <button type="button" onclick="init()" id="start">Start!</button>
+
+      <div id="webcam-container"></div>
+      <!-- Camera for testing data -->
+      <div id="label-container"></div>
+      <!-- Show the predicted label -->
+    </div>
+
+    <div class="bubble">
+      <h1>About the Creator</h1>
+      <p>
+        Hi! My name's Lira, I'm a high school student and a AI developer, I
+        think that I'm a creative person, animal's lover, lovely and I want to
+        know more about diferent culture
+      </p>
+      <img
+        src="Cute scorpion.png"
+        alt="a png photo of a cute scorpion."
+        width="160px"
+      />
+    </div>
+
+    <div class="bubble">
+      <h1>More information about medieval architecture</h1>
+      <p>
+       
+        Gothic art, developed between the 12th and 15th centuries, is deeply linked to the medieval religious context and is characterized by the strong verticality of its forms, as if everything pointed towards heaven, symbolizing the connection with the divine. Gothic architecture stands out for its pointed arches and elevated structures, while the themes are predominantly religious, reinforcing the spiritual function of art.
+
+       
+        Renaissance art, which emerged between the 14th and 16th centuries, represents a significant change by resuming the values ​​of Classical Antiquity and introducing a more human-centered vision. The technique of light and shadow, known as chiaroscuro, contributes to giving volume and naturalness to the figures.
+        
+       
+        Christian art is characterized by its focus on biblical themes, such as the life of Christ, the saints, and representations of heaven and hell. The main function of Christian art is educational and spiritual, serving as a means of transmitting religious teachings, especially in times when most of the population was illiterate.
+     
+      </p>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
